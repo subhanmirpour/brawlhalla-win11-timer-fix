@@ -1,0 +1,10 @@
+# Temporary PresentMon captures and binaries
+PresentMon-*.exe
+brawl_pm*.csv
+brawlhalla_presentmon_*.csv
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
